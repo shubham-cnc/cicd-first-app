@@ -5,7 +5,7 @@ const app = express();
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  return res.json({ message: "Hello from the server-v2, cicd has been implemented!" });
+  return res.json({ message: "Hello server is up and running!" });
 });
 
 // Health check
