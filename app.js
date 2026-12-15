@@ -5,7 +5,7 @@ const app = express();
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  return res.json({ message: "Hello from the server of first-app" });
+  return res.json({ message: "Hello from the server-v2" });
 });
 
 // Health check
